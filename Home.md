@@ -1,4 +1,4 @@
-<div style="background: #333">
+<div style="background: #333333;">
 <a href="https://iamcev.github.io/exp-game"><img src="https://s2.gifyu.com/images/exp-text.gif" alt="E. X. P." border="0" 
  width="100%"/></a>
 # Welcome to the E.X.P wiki!
