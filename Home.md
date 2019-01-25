@@ -1,3 +1,4 @@
+<div style="background: #333">
 <a href="https://iamcev.github.io/exp-game"><img src="https://s2.gifyu.com/images/exp-text.gif" alt="E. X. P." border="0" 
  width="100%"/></a>
 # Welcome to the E.X.P wiki!
@@ -21,3 +22,5 @@ add new enemies
 <hr>
 
 mlb xng dw axui. wxra aeok. vrtfzxr mp bn gvrtxl. xpbxzaev
+
+</div>
