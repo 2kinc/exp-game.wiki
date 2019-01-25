@@ -2,6 +2,11 @@
 
 ## E. X̶.̴ ̵P̴.̴ ̷is a text-bas̵e̶d̶ ̴a̷d̵dventure game whe̷r̸e you build your own infi̷n̸i̵t̶e̵ ̴w̴o̸rld while deali̷n̴g with the struggle of sur̵v̶i̴v̶ing in a str̶a̷n̴g̸e̴ ̵a̵n̶d̶ ̴u̸n̶k̸n̷o̷wn world. 
 
+### by 2K inc.
+
+<a href="https://iamcev.github.io/exp-game"><img src="https://s2.gifyu.com/images/exp-text.gif" alt="E. X. P." border="0" 
+ height="120px"/></a>
+
 todo:
 
 improve world generation algorithm to be infinite and use perlin noise
