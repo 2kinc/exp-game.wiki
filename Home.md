@@ -10,13 +10,17 @@
 
 todo:
 
-improve world generation algorithm to be infinite and use perlin noise
+* ~~improve world generation algorithm to be infinite and use perlin noise~~, add procedural generation on movement and store seed as cookie
 
-create town generation algorithm
+* create town generation algorithm
 
-disable input before game start
+* disable input before game start
 
-add new enemies
+* add new enemies
+
+* implement send feedback
+
+* wait for adsense account to activate, then add ads
 
 <hr>
 
