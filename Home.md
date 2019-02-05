@@ -10,7 +10,7 @@
 
 todo:
 
-* ~~improve world generation algorithm to be infinite and use perlin noise~~, add procedural generation on movement and store seed as cookie
+* ~~improve world generation algorithm to be infinite and use perlin noise~~, add procedural generation on movement ~~and store seed as cookie~~
 
 * create town generation algorithm
 
